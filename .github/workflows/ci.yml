@@ -1,4 +1,4 @@
-name: ci
+name: Vérification du cas — manifeste invalide
 
 on:
   push:
